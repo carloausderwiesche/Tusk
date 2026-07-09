@@ -880,5 +880,5 @@ From `docs/product-vision.md` § Explicitly Out of Scope — restated as build b
 3. **Week start day.** Monday fixed vs. user setting. **Recommended default:** Monday fixed (EU convention, founder market); add setting only when requested.
 4. **Starter-pack recipe authorship.** Founder-written vs. adapted from open sources. Licensing of recipe text matters for an open-source repo. **Recommended default:** founder-written (15–25 recipes is a weekend of writing; Carlo cooks them anyway) — zero licensing ambiguity.
 5. **On-target tolerance band.** ±5% kcal assumed in FR/US. Whether protein uses "at least" semantics instead of a band (common for muscle-building). **Recommended default:** kcal ±5%; protein: target-or-above reads as on-target; carbs/fat informational only.
-6. **Web deviation parity.** Ship quick-add on web MVP or mobile-only first? **Recommended default:** same codebase makes parity nearly free — ship everywhere.
+6. **Web deviation parity.** ~~Ship quick-add on web MVP or mobile-only first?~~ **Decided: ship everywhere.** Same codebase, near-free parity — quick-add ships on web + mobile together.
 7. **German localization timing.** Bilingual ingredient names are in the schema; full UI i18n is a separate effort. **Recommended default:** English UI for MVP, i18n-ready string layer (e.g. `i18next`) from day one so German follows cheaply.

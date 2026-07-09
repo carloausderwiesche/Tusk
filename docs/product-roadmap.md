@@ -270,7 +270,7 @@
 
 - [ ] **TASK-050** — Quick-add deviation sheet (two paths)
   Files: `src/components/features/QuickAddSheet.tsx`
-  Notes: Per FR-010: tab 1 search (reuse TASK-020 + recipes) with amount/portions → macros resolve via nutrition lib; tab 2 free-form description + kcal (required) + optional macros (default 0). Day selector defaults today. Time the paths: ≤15 s / ≤10 s. Verify: both paths save and appear in summary instantly.
+  Notes: Per FR-010: tab 1 search (reuse TASK-020 + recipes) with amount/portions → macros resolve via nutrition lib; tab 2 free-form description + kcal (required) + optional macros (default 0). Day selector defaults today. Per Open Question 6 (ship everywhere): build web + mobile together, no mobile-only phase. Time the paths: ≤15 s / ≤10 s. Verify: both paths save and appear in summary instantly on web and mobile.
 
 - [ ] **TASK-051** — Week summary screen
   Files: `app/(tabs)/summary.tsx`, `src/components/features/WeekTotalsCard.tsx`, `src/components/features/DaySummaryRow.tsx`
